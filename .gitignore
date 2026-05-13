@@ -1,0 +1,5 @@
+progress.json
+__pycache__/
+*.pyc
+*.pyo
+.env
